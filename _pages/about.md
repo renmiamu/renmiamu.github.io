@@ -244,12 +244,13 @@ Advisor: [Prof. Jiang Liu](https://www.sustech.edu.cn/en/faculties/liujiang.html
 <span class="experience-date"><time datetime="2024-09">Sep. 2024</time> &ndash; Present</span>
 </div>
 
-<span class="football-stat--appearances">11 appearances</span>, <span class="football-stat--goals">2 goals</span>.
+<span class="football-stat--appearances">15 appearances</span>, <span class="football-stat--goals">3 goals</span>, <span class="football-stat--assists">1 assist</span>.
 
 <div class="honor-list">
   <span>2024 Shenzhen City Tournament Third Place</span>
   <span>2025 Shenzhen City Tournament Runner-up</span>
   <span>2026 Shenzhen Suibian Manguan Cup Runner-up</span>
+  <span>X9 Football League Champion</span>
   <span>2024 Governor's Cup Round of 32</span>
   <span>2025 Governor's Cup Round of 16</span>
 </div>
@@ -265,7 +266,7 @@ Advisor: [Prof. Jiang Liu](https://www.sustech.edu.cn/en/faculties/liujiang.html
 <span class="experience-date"><time datetime="2024-03">Mar. 2024</time> &ndash; Present</span>
 </div>
 
-<span class="football-stat--appearances">12 appearances</span>, <span class="football-stat--goals">3 goals</span>. [Team Website](https://shulisoccer.pages.dev/)
+<span class="football-stat--appearances">12 appearances</span>, <span class="football-stat--goals">3 goals</span>, <span class="football-stat--assists">1 assist</span>. [Team Website](https://shulisoccer.pages.dev/)
 
 <div class="honor-list">
   <span>2024 College Cup Runner-up</span>
@@ -280,7 +281,7 @@ Advisor: [Prof. Jiang Liu](https://www.sustech.edu.cn/en/faculties/liujiang.html
 <div markdown="1">
 ### Shuli College Freshman Team
 <span class="experience-date experience-date--inline"><time datetime="2023-09">Sep. 2023</time> &ndash; <time datetime="2023-12">Dec. 2023</time></span>: <span class="football-stat--appearances">2 appearances</span>, <span class="football-stat--goals">0 goals</span>.<br>
-<span class="experience-date experience-date--inline"><time datetime="2026-10">Oct. 2026</time></span> (**Captain**): <span class="football-stat--appearances">3 appearances</span>, <span class="football-stat--goals">1 goal</span>.
+<span class="experience-date experience-date--inline"><time datetime="2026-10">Oct. 2026</time></span> (**Captain**): <span class="football-stat--appearances">3 appearances</span>, <span class="football-stat--goals">1 goal</span>, <span class="football-stat--assists">2 assists</span>.
 
 <div class="honor-list">
   <span>2026 Freshman Cup Runner-up</span>
