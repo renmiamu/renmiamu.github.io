@@ -250,7 +250,7 @@ Advisor: [Prof. Jiang Liu](https://www.sustech.edu.cn/en/faculties/liujiang.html
   <span><span aria-hidden="true">🥉</span> 2024 Shenzhen City Tournament Third Place</span>
   <span><span aria-hidden="true">🥈</span> 2025 Shenzhen City Tournament Runner-up</span>
   <span><span aria-hidden="true">🥈</span> 2026 Shenzhen Suibian Manguan Cup Runner-up</span>
-  <span><span aria-hidden="true">🥇</span> X9 Football League Champion</span>
+  <span><span aria-hidden="true">🥇</span> 2026 X9 Football League Champion</span>
   <span>2024 Governor's Cup Round of 32</span>
   <span>2025 Governor's Cup Round of 16</span>
 </div>
