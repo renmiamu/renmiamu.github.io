@@ -739,9 +739,10 @@ h1:before, .anchor:before {
     gap: .45rem;
     margin-top: .7rem;
 
-    span {
+    > span {
         display: inline-flex;
         align-items: center;
+        gap: .3rem;
         padding: .24rem .55rem;
         border-radius: 999px;
         color: #22405f;
@@ -753,13 +754,13 @@ h1:before, .anchor:before {
     }
 }
 
-.team-grid .team-card:nth-child(1) .honor-list span {
+.team-grid .team-card:nth-child(1) .honor-list > span {
     color: #183b67;
     background: #eaf2fb;
     border-color: #cddff2;
 }
 
-.team-grid .team-card:nth-child(2) .honor-list span {
+.team-grid .team-card:nth-child(2) .honor-list > span {
     color: #6a3a14;
     background: #fff1df;
     border-color: #efd1ad;
@@ -1348,19 +1349,19 @@ select {
 }
 
 .award-years span,
-.team-grid .team-card:nth-child(1) .honor-list span {
+.team-grid .team-card:nth-child(1) .honor-list > span {
     color: var(--site-blue-chip-text);
     background: var(--site-blue-chip-bg);
     border-color: var(--site-blue-chip-border);
 }
 
-.honor-list span {
+.honor-list > span {
     color: var(--site-cool-chip-text);
     background: var(--site-cool-chip-bg);
     border-color: var(--site-cool-chip-border);
 }
 
-.team-grid .team-card:nth-child(2) .honor-list span {
+.team-grid .team-card:nth-child(2) .honor-list > span {
     color: var(--site-warm-chip-text);
     background: var(--site-warm-chip-bg);
     border-color: var(--site-warm-chip-border);
