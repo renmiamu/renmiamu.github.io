@@ -281,9 +281,11 @@ Advisor: [Prof. Jiang Liu](https://www.sustech.edu.cn/en/faculties/liujiang.html
 <div markdown="1">
 ### Shuli College Freshman Team
 <span class="experience-date experience-date--inline"><time datetime="2023-09">Sep. 2023</time> &ndash; <time datetime="2023-12">Dec. 2023</time></span>: <span class="football-stat--appearances">2 appearances</span>, <span class="football-stat--goals">0 goals</span>.<br>
+<span class="experience-date experience-date--inline"><time datetime="2025-10">Oct. 2025</time></span> (**Manager**)<br>
 <span class="experience-date experience-date--inline"><time datetime="2026-10">Oct. 2026</time></span> (**Captain**): <span class="football-stat--appearances">3 appearances</span>, <span class="football-stat--goals">1 goal</span>, <span class="football-stat--assists">2 assists</span>.
 
 <div class="honor-list">
+  <span><span aria-hidden="true">🥇</span> 2025 Freshman Cup Champion</span>
   <span><span aria-hidden="true">🥈</span> 2026 Freshman Cup Runner-up</span>
 </div>
 </div>
