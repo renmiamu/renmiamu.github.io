@@ -246,14 +246,29 @@ Advisor: [Prof. Jiang Liu](https://www.sustech.edu.cn/en/faculties/liujiang.html
 
 <span class="football-stat--appearances">15 appearances</span>, <span class="football-stat--goals">3 goals</span>, <span class="football-stat--assists">1 assist</span>.
 
-<div class="honor-list">
-  <span><span aria-hidden="true">🥉</span> 2024 Shenzhen City Tournament Third Place</span>
-  <span><span aria-hidden="true">🥈</span> 2025 Shenzhen City Tournament Runner-up</span>
-  <span><span aria-hidden="true">🥈</span> 2026 Shenzhen Suibian Manguan Cup Runner-up</span>
-  <span><span aria-hidden="true">🥇</span> 2026 X9 Football League Champion</span>
-  <span>2024 Governor's Cup Round of 32</span>
-  <span>2025 Governor's Cup Round of 16</span>
-</div>
+<dl class="football-honors">
+  <div>
+    <dt><time datetime="2024">2024</time></dt>
+    <dd><ul role="list">
+      <li><span>Shenzhen City Tournament</span> <span class="honor-result"><span aria-hidden="true">🥉</span> Third Place</span></li>
+      <li><span>Governor's Cup</span> <span class="honor-result">Round of 32</span></li>
+    </ul></dd>
+  </div>
+  <div>
+    <dt><time datetime="2025">2025</time></dt>
+    <dd><ul role="list">
+      <li><span>Shenzhen City Tournament</span> <span class="honor-result"><span aria-hidden="true">🥈</span> Runner-up</span></li>
+      <li><span>Governor's Cup</span> <span class="honor-result">Round of 16</span></li>
+    </ul></dd>
+  </div>
+  <div>
+    <dt><time datetime="2026">2026</time></dt>
+    <dd><ul role="list">
+      <li><span>Shenzhen Suibian Manguan Cup</span> <span class="honor-result"><span aria-hidden="true">🥈</span> Runner-up</span></li>
+      <li><span>X9 Football League</span> <span class="honor-result"><span aria-hidden="true">🥇</span> Champion</span></li>
+    </ul></dd>
+  </div>
+</dl>
 </div>
 </div>
 
@@ -268,11 +283,26 @@ Advisor: [Prof. Jiang Liu](https://www.sustech.edu.cn/en/faculties/liujiang.html
 
 <span class="football-stat--appearances">12 appearances</span>, <span class="football-stat--goals">3 goals</span>, <span class="football-stat--assists">1 assist</span>. [Team Website](https://shulisoccer.pages.dev/)
 
-<div class="honor-list">
-  <span><span aria-hidden="true">🥈</span> 2024 College Cup Runner-up</span>
-  <span><span aria-hidden="true">🥉</span> 2025 College Cup Third Place</span>
-  <span><span aria-hidden="true">🥈</span> 2026 College Cup Runner-up</span>
-</div>
+<dl class="football-honors">
+  <div>
+    <dt><time datetime="2024">2024</time></dt>
+    <dd><ul role="list">
+      <li><span>College Cup</span> <span class="honor-result"><span aria-hidden="true">🥈</span> Runner-up</span></li>
+    </ul></dd>
+  </div>
+  <div>
+    <dt><time datetime="2025">2025</time></dt>
+    <dd><ul role="list">
+      <li><span>College Cup</span> <span class="honor-result"><span aria-hidden="true">🥉</span> Third Place</span></li>
+    </ul></dd>
+  </div>
+  <div>
+    <dt><time datetime="2026">2026</time></dt>
+    <dd><ul role="list">
+      <li><span>College Cup</span> <span class="honor-result"><span aria-hidden="true">🥈</span> Runner-up</span></li>
+    </ul></dd>
+  </div>
+</dl>
 </div>
 </div>
 
@@ -284,10 +314,20 @@ Advisor: [Prof. Jiang Liu](https://www.sustech.edu.cn/en/faculties/liujiang.html
 <span class="experience-date experience-date--inline"><time datetime="2025-10">Oct. 2025</time></span> (**Manager**)<br>
 <span class="experience-date experience-date--inline"><time datetime="2026-10">Oct. 2026</time></span> (**Captain**): <span class="football-stat--appearances">3 appearances</span>, <span class="football-stat--goals">1 goal</span>, <span class="football-stat--assists">2 assists</span>.
 
-<div class="honor-list">
-  <span><span aria-hidden="true">🥇</span> 2025 Freshman Cup Champion</span>
-  <span><span aria-hidden="true">🥈</span> 2026 Freshman Cup Runner-up</span>
-</div>
+<dl class="football-honors">
+  <div>
+    <dt><time datetime="2025">2025</time></dt>
+    <dd><ul role="list">
+      <li><span>Freshman Cup</span> <span class="honor-result"><span aria-hidden="true">🥇</span> Champion</span></li>
+    </ul></dd>
+  </div>
+  <div>
+    <dt><time datetime="2026">2026</time></dt>
+    <dd><ul role="list">
+      <li><span>Freshman Cup</span> <span class="honor-result"><span aria-hidden="true">🥈</span> Runner-up</span></li>
+    </ul></dd>
+  </div>
+</dl>
 </div>
 </div>
 </div>

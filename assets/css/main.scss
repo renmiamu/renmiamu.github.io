@@ -677,6 +677,10 @@ h1:before, .anchor:before {
 
 .team-card {
     border-left-color: var(--site-accent-blue);
+
+    > .logo-frame {
+        align-self: start;
+    }
 }
 
 .team-grid .team-card:nth-child(2) {
@@ -733,37 +737,53 @@ h1:before, .anchor:before {
     transform: scale(.70);
 }
 
-.honor-list {
-    display: flex;
-    flex-wrap: wrap;
-    gap: .45rem;
-    margin-top: .7rem;
+.football-honors {
+    margin: .7rem 0 0;
 
-    > span {
-        display: inline-flex;
-        align-items: center;
-        gap: .3rem;
-        padding: .24rem .55rem;
-        border-radius: 999px;
-        color: #22405f;
-        background: #eef5f8;
-        border: 1px solid #d7e6ed;
-        font-size: .82rem;
-        line-height: 1.35;
-        font-weight: 700;
+    > div {
+        display: grid;
+        grid-template-columns: 3rem minmax(0, 1fr);
+        column-gap: .45rem;
+        padding: .45rem 0;
+        border-top: 1px solid var(--site-border-soft);
+        font-size: .88rem;
+        line-height: 1.45;
     }
-}
 
-.team-grid .team-card:nth-child(1) .honor-list > span {
-    color: #183b67;
-    background: #eaf2fb;
-    border-color: #cddff2;
-}
+    dt,
+    dd,
+    ul {
+        margin: 0;
+    }
 
-.team-grid .team-card:nth-child(2) .honor-list > span {
-    color: #6a3a14;
-    background: #fff1df;
-    border-color: #efd1ad;
+    dt {
+        color: var(--site-soft-text);
+        font-variant-numeric: tabular-nums;
+    }
+
+    dd {
+        font: inherit;
+    }
+
+    ul {
+        display: grid;
+        gap: .3rem;
+        padding: 0;
+        list-style: none;
+    }
+
+    li {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: .1rem .75rem;
+    }
+
+    .honor-result {
+        color: var(--site-muted-text);
+        font-weight: 600;
+    }
 }
 
 @include breakpoint(max-width $small) {
@@ -1348,23 +1368,10 @@ select {
     color: var(--site-soft-text);
 }
 
-.award-years span,
-.team-grid .team-card:nth-child(1) .honor-list > span {
+.award-years span {
     color: var(--site-blue-chip-text);
     background: var(--site-blue-chip-bg);
     border-color: var(--site-blue-chip-border);
-}
-
-.honor-list > span {
-    color: var(--site-cool-chip-text);
-    background: var(--site-cool-chip-bg);
-    border-color: var(--site-cool-chip-border);
-}
-
-.team-grid .team-card:nth-child(2) .honor-list > span {
-    color: var(--site-warm-chip-text);
-    background: var(--site-warm-chip-bg);
-    border-color: var(--site-warm-chip-border);
 }
 
 .page__footer {
