@@ -244,7 +244,7 @@ Advisor: [Prof. Jiang Liu](https://www.sustech.edu.cn/en/faculties/liujiang.html
 <span class="experience-date"><time datetime="2024-09">Sep. 2024</time> &ndash; Present</span>
 </div>
 
-<span class="football-stat--appearances">15 appearances</span>, <span class="football-stat--goals">3 goals</span>, <span class="football-stat--assists">1 assist</span>.
+<span class="football-stat--appearances">17 appearances</span>, <span class="football-stat--goals">3 goals</span>, <span class="football-stat--assists">1 assist</span>.
 
 <dl class="football-honors">
   <div>
@@ -266,6 +266,7 @@ Advisor: [Prof. Jiang Liu](https://www.sustech.edu.cn/en/faculties/liujiang.html
     <dd><ul role="list">
       <li><span>Shenzhen Suibian Manguan Cup</span> <span class="honor-result"><span aria-hidden="true">🥈</span> Runner-up</span></li>
       <li><span>X9 Football League</span> <span class="honor-result"><span aria-hidden="true">🥇</span> Champion</span></li>
+      <li><span>Governor's Cup</span></li>
     </ul></dd>
   </div>
 </dl>
