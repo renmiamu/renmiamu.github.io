@@ -36,30 +36,90 @@ My research interests include **large language models (LLMs)**, large reasoning 
 </div>
 </div>
 
+<span class='anchor' id='news'></span>
+
+# Latest News
+
+<div class="section-card news-card">
+  <ul class="news-list" role="list" aria-label="Latest news">
+    <li class="news-item news-item--highlight">
+      <time class="news-date" datetime="2026-12">2026.12</time>
+      <div class="news-body">
+        🎉 Our paper <a href="https://arxiv.org/abs/2611.30338"><em>Learning Teacher Output Preferences from Final Responses for Reasoning Distillation</em></a> was accepted to <span class="news-badge">ICLR 2027</span>! Many thanks to all my collaborators.
+      </div>
+    </li>
+    <li class="news-item">
+      <time class="news-date" datetime="2026-12">2026.12</time>
+      <div class="news-body">
+        ⚽ Played my final match for the <a href="#football">SUSTech University Football Team</a> at the <strong>Governor's Cup</strong>, finishing with 17 appearances, 3 goals, and 1 assist.
+      </div>
+    </li>
+    <li class="news-item">
+      <time class="news-date" datetime="2026-12">2026.12</time>
+      <div class="news-body">
+        🏆 Won the <strong>X9 Football League</strong> championship with the <a href="#football">SUSTech University Football Team</a>!
+      </div>
+    </li>
+    <li class="news-item">
+      <time class="news-date" datetime="2026-12">2026.12</time>
+      <div class="news-body">
+        Released the technical report <a href="https://arxiv.org/abs/2612.03702"><em>KnowinBrain-1.5: Building an Embodied Vision-Language Model through Supervision and Capability Integration</em></a>. Many thanks to all my collaborators!
+      </div>
+    </li>
+    <li class="news-item">
+      <time class="news-date" datetime="2026-11">2026.11</time>
+      <div class="news-body">
+        Released our survey <a href="{{ '/papers/vlm-grounding-interfaces.pdf' | relative_url }}"><em>From Visual Answers to Executable Actions: A Survey of VLM Grounding Interfaces</em></a>.
+      </div>
+    </li>
+    <li class="news-item">
+      <time class="news-date" datetime="2026-11">2026.11</time>
+      <div class="news-body">
+        Released our new paper <a href="https://arxiv.org/abs/2611.30338"><em>Learning Teacher Output Preferences from Final Responses for Reasoning Distillation</em></a>.
+      </div>
+    </li>
+    <li class="news-item">
+      <time class="news-date" datetime="2026-10">2026.10</time>
+      <div class="news-body">
+        Joined <a href="https://knowinai.com/">KNOWIN AI</a> as an Algorithm Intern in the Foundation Model Group.
+      </div>
+    </li>
+    <li class="news-item">
+      <time class="news-date" datetime="2026-10">2026.10</time>
+      <div class="news-body">
+        🥈 Captained the <a href="#football">Shuli College Freshman Team</a> to a runner-up finish in the <strong>Freshman Cup</strong>.
+      </div>
+    </li>
+    <li class="news-item">
+      <time class="news-date" datetime="2026-08">2026.08</time>
+      <div class="news-body">
+        Released our new paper <a href="https://arxiv.org/abs/2608.09542"><em>Dual-Adversarial Safety Alignment: Cultivating Intrinsic Threat Comprehension in LRMs</em></a>.
+      </div>
+    </li>
+    <li class="news-item">
+      <time class="news-date" datetime="2026-06">2026.06</time>
+      <div class="news-body">
+        🥈 Finished as runner-up in the <strong>Shenzhen Suibian Manguan Cup</strong> with the <a href="#football">SUSTech University Football Team</a>.
+      </div>
+    </li>
+    <li class="news-item">
+      <time class="news-date" datetime="2026-05">2026.05</time>
+      <div class="news-body">
+        🥈 Captained the <a href="#football">Shuli College Football Team</a> to a runner-up finish in the <strong>College Cup</strong>, tying the team's best-ever record!
+      </div>
+    </li>
+    <li class="news-item">
+      <time class="news-date" datetime="2026-01">2026.01</time>
+      <div class="news-body">
+        Joined <a href="https://pradalab1.github.io/">KAUST PRADA Lab</a> as a Research Intern, advised by <a href="https://shao3wangdi.github.io/">Prof. Di Wang</a>.
+      </div>
+    </li>
+  </ul>
+</div>
+
 <span class='anchor' id='publications'></span>
 
 # Publications
-
-<div class="publication-card publication-card--with-image" markdown="1">
-<div class="publication-card__image">
-<a href="{{ '/papers/vlm-grounding-interfaces.pdf' | relative_url }}"><img src="{{ '/images/vlm-grounding-cover.png' | relative_url }}" width="1100" height="1600" alt="First page of the VLM Grounding Interfaces survey"></a>
-</div>
-<div class="publication-card__content" markdown="1">
-### [From Visual Answers to Executable Actions: A Survey of VLM Grounding Interfaces]({{ '/papers/vlm-grounding-interfaces.pdf' | relative_url }})
-
-**Hongli Shen**, Jianghan Wang, Binghui Xie, Tan Su, Haoxiang Yang, Ruxin Wang, Ximing Zheng, Qixiong Jiang, Ruize Gao, Tianyi Zhang, Zexi Li, Han Yang, Peiran Dong, Yangkai Wei, Kaiwen Zhou, Yinchuan Li.
-
-<div class="pub-links">
-  <a class="pub-link--paper" href="{{ '/papers/vlm-grounding-interfaces.pdf' | relative_url }}" title="Read the full preprint PDF">
-    <span><span aria-hidden="true">📄</span> PDF</span>
-    <span class="pub-link__detail">Preprint 2026</span>
-  </a>
-  <a href="https://doi.org/10.5281/zenodo.24534276">
-    <span>Zenodo DOI</span>
-  </a>
-</div>
-</div>
-</div>
 
 <div class="publication-card publication-card--with-image" markdown="1">
 <div class="publication-card__image">
@@ -73,7 +133,7 @@ My research interests include **large language models (LLMs)**, large reasoning 
 <div class="pub-links">
   <a class="pub-link--paper" href="https://arxiv.org/abs/2611.30338" title="Paper on arXiv">
     <span><span aria-hidden="true">📄</span> Paper</span>
-    <span class="pub-link__detail">Preprint 2026</span>
+    <span class="pub-link__detail">ICLR 2027</span>
   </a>
   <a href="https://github.com/renmiamu/fopl">
     <span><i class="fab fa-github" aria-hidden="true"></i> Code</span>
@@ -109,6 +169,45 @@ My research interests include **large language models (LLMs)**, large reasoning 
   <a href="https://github.com/renmiamu/AdvSafe">
     <span><i class="fab fa-github" aria-hidden="true"></i> Code</span>
     <span class="pub-link__detail">GitHub</span>
+  </a>
+</div>
+</div>
+</div>
+
+<div class="publication-card publication-card--with-image" markdown="1">
+<div class="publication-card__image">
+<a href="{{ '/papers/vlm-grounding-interfaces.pdf' | relative_url }}"><img src="{{ '/images/vlm-grounding-cover.png' | relative_url }}" width="1100" height="1600" alt="First page of the VLM Grounding Interfaces survey"></a>
+</div>
+<div class="publication-card__content" markdown="1">
+### [From Visual Answers to Executable Actions: A Survey of VLM Grounding Interfaces]({{ '/papers/vlm-grounding-interfaces.pdf' | relative_url }})
+
+**Hongli Shen**, Jianghan Wang, Binghui Xie, Tan Su, Haoxiang Yang, Ruxin Wang, Ximing Zheng, Qixiong Jiang, Ruize Gao, Tianyi Zhang, Zexi Li, Han Yang, Peiran Dong, Yangkai Wei, Kaiwen Zhou, Yinchuan Li.
+
+<div class="pub-links">
+  <a class="pub-link--paper" href="{{ '/papers/vlm-grounding-interfaces.pdf' | relative_url }}" title="Read the full preprint PDF">
+    <span><span aria-hidden="true">📄</span> PDF</span>
+    <span class="pub-link__detail">Preprint 2026</span>
+  </a>
+  <a href="https://doi.org/10.5281/zenodo.24534276">
+    <span>Zenodo DOI</span>
+  </a>
+</div>
+</div>
+</div>
+
+<div class="publication-card publication-card--with-image" markdown="1">
+<div class="publication-card__image">
+<a href="https://arxiv.org/abs/2612.03702"><img src="{{ '/images/knowinbrain-overview.png' | relative_url }}" width="1600" height="667" alt="Overview of KnowinBrain-1.5 embodied vision-language capabilities"></a>
+</div>
+<div class="publication-card__content" markdown="1">
+### [KnowinBrain-1.5: Building an Embodied Vision-Language Model through Supervision and Capability Integration](https://arxiv.org/abs/2612.03702)
+
+Tan Su, HaoXiang Yang, Binghui Xie, ..., **Hongli Shen**, Kaiwen Zhou, James Cheng, Yinchuan Li.
+
+<div class="pub-links">
+  <a class="pub-link--paper" href="https://arxiv.org/abs/2612.03702" title="Technical report on arXiv">
+    <span><span aria-hidden="true">📄</span> Paper</span>
+    <span class="pub-link__detail">Tech Report 2026</span>
   </a>
 </div>
 </div>
@@ -206,7 +305,7 @@ Advisor: [Shaolei Zhang](https://zhangshaolei1998.github.io/). Research directio
 <div class="org-card" markdown="1">
 <div class="logo-frame"><img src="images/kaust-logo.png" alt="KAUST logo"></div>
 <div markdown="1">
-### KAUST PRADA Lab
+### [KAUST PRADA Lab](https://pradalab1.github.io/)
 <div class="experience-meta">
 <strong>Research Intern</strong>
 <span class="experience-date"><time datetime="2026-01">Jan. 2026</time> &ndash; <time datetime="2026-09">Sep. 2026</time></span>
